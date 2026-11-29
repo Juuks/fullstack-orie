@@ -87,7 +87,8 @@ function desenhar_modelo1(ctx) {
 
     // arcos de cima (meia-volta, de PI até 2*PI)
     desenhar_arco(ctx, 150, 150, 60, pi, 2 * pi, "", "green");
-    desenhar_arco(ctx, 150, 150, 80, pi, 2 * pi, "", "green");
+    desenhar_arco(ctx, 150, 150, 80, pi, 1.25 * pi, "", "green");
+    desenhar_arco(ctx, 150, 150, 80, 1.75 * pi, 2* pi, "", "green");
 
     // arcos de baixo (um quarto de volta cada)
     desenhar_arco(ctx, 150, 300, 80, pi, 1.5 * pi, "", "green");
