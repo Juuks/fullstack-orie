@@ -1,0 +1,79 @@
+body {
+    background-color: #0f172a;
+}
+
+.jogo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.instrucao {
+    color: #94a3b8;
+    font-size: 1.2rem;
+    margin: 10px 0 30px;
+}
+
+#caixa {
+    background-color: #1e293b;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 12px;
+    transition: background-color 0.3s;
+}
+
+#formulario {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#chute {
+    width: 140px;
+    padding: 10px;
+    font-size: 1.4rem;
+    text-align: center;
+    border: 2px solid #38bdf8;
+    border-radius: 8px;
+    background-color: #0f172a;
+    color: #ffffff;
+}
+
+#chute:focus {
+    outline: none;
+    box-shadow: 0 0 10px #38bdf8;
+}
+
+.botao-jogo {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #020617;
+    background-color: #38bdf8;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-jogo:hover {
+    background-color: #7dd3fc;
+    transform: scale(1.05);
+}
+
+#mensagem {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 20px 0 5px;
+}
+
+#tentativas {
+    color: #cbd5e1;
+}
+
+#reiniciar {
+    margin-top: 20px;
+}
