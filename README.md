@@ -8,3 +8,4 @@ O site principal fica no LAB 2 (`lab2/index.html` e `lab2/projects.html`). A tab
 - [LAB 2 - Esqueleto do site](lab2/)
 - [LAB 3 - Copiando um modelo](lab3/)
 - [LAB 4 - Adivinhação](lab4/)
+- [LAB 5 - Canvas](lab5/)

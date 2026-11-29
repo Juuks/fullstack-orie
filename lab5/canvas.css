@@ -1,0 +1,45 @@
+body {
+    background-color: #0f172a;
+}
+
+.pagina-canvas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.instrucao {
+    color: #94a3b8;
+    font-size: 1.2rem;
+    margin: 10px 0 30px;
+}
+
+.desenhos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 40px;
+}
+
+.quadro {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.quadro p {
+    margin: 12px 0 0;
+    color: #cbd5e1;
+}
+
+canvas {
+    display: block;
+    background-color: white;
+}
+
+#canvas1 {
+    border: 1px solid black;
+}
