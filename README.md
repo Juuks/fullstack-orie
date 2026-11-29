@@ -2,6 +2,8 @@
 
 Laboratórios da disciplina de Programação Full Stack - FEI.
 
+O site principal fica no LAB 2 (`lab2/index.html` e `lab2/projects.html`). A tabela de projetos leva às páginas dos outros LABs.
+
 - [LAB 1 - Página inicial](lab1/)
 - [LAB 2 - Esqueleto do site](lab2/)
 - [LAB 3 - Copiando um modelo](lab3/)
