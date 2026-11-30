@@ -1,0 +1,16 @@
+{
+  "name": "lab8-servidor",
+  "version": "1.0.0",
+  "description": "LAB 8 - Servidor - Get, Post e Template",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "author": "Felipe Jun Sasahara",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  }
+}

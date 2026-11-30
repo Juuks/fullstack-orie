@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felipe Jun Sasahara - Resposta</title>
+    <link rel="stylesheet" href="/lab2/style.css">
+    <link rel="stylesheet" href="/lab8/estilo.css">
+</head>
+
+<body>
+    <header id="topo">
+        <span class="logo">Felipe<span class="destaque">.dev</span></span>
+        <nav id="menu">
+            <a href="/lab2/index.html">Início</a>
+            <a href="/lab2/projects.html">Projetos</a>
+        </nav>
+    </header>
+
+    <main class="pagina-form">
+        <div class="caixa">
+            <h1>Resposta</h1>
+
+            <% if (sucesso) { %>
+                <p class="sucesso"><%= status %></p>
+            <% } else { %>
+                <p class="erro"><%= status %></p>
+            <% } %>
+
+            <p>Login: <%= login %></p>
+
+            <p class="link"><a class="voltar" href="<%= voltar %>">Voltar</a></p>
+        </div>
+    </main>
+</body>
+
+</html>

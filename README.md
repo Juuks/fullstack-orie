@@ -11,3 +11,4 @@ O site principal fica no LAB 2 (`lab2/index.html` e `lab2/projects.html`). A tab
 - [LAB 5 - Canvas](lab5/)
 - [LAB 6 - Animação](lab6/)
 - [LAB 7 - Servidor estático](lab7/)
+- [LAB 8 - Get, Post e Template](lab8/)
