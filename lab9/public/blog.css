@@ -1,0 +1,90 @@
+body {
+    background-color: #0f172a;
+}
+
+.pagina-blog {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.pagina-blog h1 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.botao-blog,
+.caixa input[type="submit"] {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 2px solid #38bdf8;
+    border-radius: 6px;
+    background-color: #38bdf8;
+    color: #020617;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 24px;
+}
+
+.botao-blog:hover,
+.caixa input[type="submit"]:hover {
+    background-color: transparent;
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.post {
+    background-color: #1e293b;
+    border: 1px solid #38bdf8;
+    border-radius: 10px;
+    padding: 16px 24px;
+    margin-bottom: 16px;
+    width: 100%;
+    max-width: 700px;
+}
+
+.post h2 {
+    font-size: 1.4rem;
+    color: #e2e8f0;
+}
+
+.resumo {
+    color: #94a3b8;
+    font-style: italic;
+}
+
+.vazio {
+    color: #94a3b8;
+}
+
+.caixa {
+    background-color: #1e293b;
+    padding: 30px 40px;
+    border-radius: 12px;
+    text-align: center;
+    width: 100%;
+    max-width: 450px;
+}
+
+.caixa form p {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 14px;
+}
+
+.caixa input[type="text"],
+.caixa textarea {
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #38bdf8;
+    border-radius: 6px;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-family: inherit;
+}
+
+.link {
+    color: #94a3b8;
+}

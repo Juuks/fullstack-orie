@@ -1,0 +1,17 @@
+{
+  "name": "lab9-blog",
+  "version": "1.0.0",
+  "description": "LAB 9 - BD - Create e Read",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "author": "Felipe Jun Sasahara",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "mongodb": "4.12"
+  }
+}
