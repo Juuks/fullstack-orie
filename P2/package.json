@@ -1,0 +1,18 @@
+{
+  "name": "p2-convidados",
+  "version": "1.0.0",
+  "description": "P2 - Lista de convidados da FEI (prova corrigida)",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "author": "Felipe Jun Sasahara",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "colors": "^1.4.0",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "mongodb": "4.12"
+  }
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <title>Lista de Convidados</title>
+        <meta charset="utf-8">
+        <link href="style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <h1>Lista de convidados da FEI</h1>
+        <img class="convidados" src="convidados.png">
+
+        <h2>Adicionar convidado:</h2>
+        <form method="post" action="/cadastro">
+            Nome do convidado: <input type="text" name="nome" required><br>
+            Quantidade de acompanhantes: <input type="number" name="qtde" min="0" required><br>
+            <input type="submit" value="Incluir">
+        </form>
+
+        <h2>Lista de convidados:</h2>
+        <% for (let i = 0; i < convidados.length; i++) { %>
+            <%= convidados[i].db_nome %> - <%= convidados[i].db_qtde %> acompanhantes<br>
+        <% } %>
+
+        <p>Total: <%= total %> pessoas.</p>
+    </body>
+</html>

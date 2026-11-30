@@ -1,0 +1,12 @@
+body {
+    background-color: bisque;
+    text-align: center;
+}
+
+.convidados {
+    height: 200px;
+}
+
+.resposta {
+    text-align: left;
+}

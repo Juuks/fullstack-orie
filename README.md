@@ -14,3 +14,5 @@ O site principal fica no LAB 2 (`lab2/index.html` e `lab2/projects.html`). A tab
 - [LAB 8 - Get, Post e Template](lab8/)
 - [LAB 9 - BD - Create e Read](lab9/)
 - [LAB 10 - BD - Update e Delete](lab10/)
+
+- [P2 - Prova do semestre passado (corrigida) + resumo para a prova](P2/)
