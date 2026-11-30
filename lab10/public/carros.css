@@ -1,0 +1,163 @@
+body {
+    background-color: #0f172a;
+}
+
+.pagina {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.pagina h1 {
+    font-size: 2.2rem;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.caixa {
+    background-color: #1e293b;
+    padding: 30px 40px;
+    border-radius: 12px;
+    text-align: center;
+    width: 100%;
+    max-width: 420px;
+    margin-bottom: 30px;
+}
+
+.caixa h2 {
+    margin-bottom: 16px;
+}
+
+.caixa form p {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 14px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"] {
+    padding: 8px;
+    border: 1px solid #38bdf8;
+    border-radius: 6px;
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+input[type="submit"],
+button,
+.botao-carro {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #38bdf8;
+    border-radius: 6px;
+    background-color: #38bdf8;
+    color: #020617;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+button:hover,
+.botao-carro:hover {
+    background-color: transparent;
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+button.remover {
+    background-color: #f87171;
+    border-color: #f87171;
+}
+
+button.remover:hover {
+    background-color: transparent;
+    color: #f87171;
+}
+
+.link {
+    margin-top: 16px;
+    color: #94a3b8;
+}
+
+/* ---------- listagem ---------- */
+
+.lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+    width: 100%;
+    max-width: 900px;
+}
+
+.carro {
+    background-color: #1e293b;
+    border: 1px solid #38bdf8;
+    border-radius: 10px;
+    padding: 16px 20px;
+    text-align: center;
+}
+
+.disponivel {
+    color: #4ade80;
+}
+
+.esgotado {
+    color: #f87171;
+    font-weight: bold;
+}
+
+.vazio {
+    color: #94a3b8;
+}
+
+/* ---------- gerência ---------- */
+
+.caixa.larga {
+    max-width: 900px;
+}
+
+.form-linha {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.form-linha input[type="text"],
+.form-linha input[type="number"] {
+    width: 130px;
+}
+
+#tabela-carros {
+    border-collapse: collapse;
+    background-color: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#tabela-carros th,
+#tabela-carros td {
+    padding: 10px;
+    text-align: center;
+}
+
+#tabela-carros th {
+    background-color: #020617;
+    color: #38bdf8;
+}
+
+#tabela-carros input[type="text"] {
+    width: 120px;
+}
+
+#tabela-carros input[type="number"] {
+    width: 80px;
+}
+
+.acoes form {
+    display: flex;
+    gap: 6px;
+}

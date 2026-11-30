@@ -1,0 +1,17 @@
+{
+  "name": "lab10-carros",
+  "version": "1.0.0",
+  "description": "LAB 10 - BD - Update e Delete",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "author": "Felipe Jun Sasahara",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "mongodb": "4.12"
+  }
+}

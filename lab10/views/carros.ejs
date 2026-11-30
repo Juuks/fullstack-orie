@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felipe Jun Sasahara - Carros</title>
+    <link rel="stylesheet" href="/lab2/style.css">
+    <link rel="stylesheet" href="/carros.css">
+</head>
+
+<body>
+    <header id="topo">
+        <span class="logo">Felipe<span class="destaque">.dev</span></span>
+        <nav id="menu">
+            <a href="/lab2/projects.html">Projetos</a>
+            <a href="/carros">Carros</a>
+            <a href="/login.html">Login</a>
+        </nav>
+    </header>
+
+    <main class="pagina">
+        <h1>Carros disponíveis</h1>
+
+        <% if (carros.length == 0) { %>
+            <p class="vazio">Nenhum carro cadastrado.</p>
+        <% } %>
+
+        <div class="lista">
+            <% for (var i = 0; i < carros.length; i++) { %>
+                <div class="carro">
+                    <h2><%= carros[i].marca %> <%= carros[i].modelo %></h2>
+                    <p>Ano: <%= carros[i].ano %></p>
+
+                    <% if (carros[i].qtde_disponivel == 0) { %>
+                        <p class="esgotado">Esgotado</p>
+                    <% } else { %>
+                        <p class="disponivel">Disponíveis: <%= carros[i].qtde_disponivel %></p>
+                    <% } %>
+                </div>
+            <% } %>
+        </div>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felipe Jun Sasahara - Gerência</title>
+    <link rel="stylesheet" href="/lab2/style.css">
+    <link rel="stylesheet" href="/carros.css">
+</head>
+
+<body>
+    <header id="topo">
+        <span class="logo">Felipe<span class="destaque">.dev</span></span>
+        <nav id="menu">
+            <a href="/lab2/projects.html">Projetos</a>
+            <a href="/carros">Carros</a>
+            <a href="/login.html">Sair</a>
+        </nav>
+    </header>
+
+    <main class="pagina">
+        <h1>Gerência dos carros</h1>
+
+        <div class="caixa larga">
+            <h2>Cadastrar novo carro</h2>
+
+            <form action="/cadastrar_carro" method="post" class="form-linha">
+                <input type="text" name="marca" placeholder="Marca" required>
+                <input type="text" name="modelo" placeholder="Modelo" required>
+                <input type="number" name="ano" placeholder="Ano" required>
+                <input type="number" name="qtde_disponivel" placeholder="Qtde" min="0" required>
+                <input type="submit" value="Cadastrar">
+            </form>
+        </div>
+
+        <table id="tabela-carros">
+            <thead>
+                <tr>
+                    <th>Marca</th>
+                    <th>Modelo</th>
+                    <th>Ano</th>
+                    <th>Qtde</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% for (var i = 0; i < carros.length; i++) { %>
+                    <!-- cada linha tem o seu form; os inputs se ligam a ele pelo atributo form -->
+                    <tr>
+                        <td><input form="carro<%= i %>" type="text" name="marca" value="<%= carros[i].marca %>" required></td>
+                        <td><input form="carro<%= i %>" type="text" name="modelo" value="<%= carros[i].modelo %>" required></td>
+                        <td><input form="carro<%= i %>" type="number" name="ano" value="<%= carros[i].ano %>" required></td>
+                        <td>
+                            <input form="carro<%= i %>" type="number" name="qtde_disponivel" value="<%= carros[i].qtde_disponivel %>" min="0" required>
+                            <% if (carros[i].qtde_disponivel == 0) { %>
+                                <span class="esgotado">Esgotado</span>
+                            <% } %>
+                        </td>
+                        <td class="acoes">
+                            <form id="carro<%= i %>" method="post">
+                                <input type="hidden" name="id" value="<%= carros[i]._id %>">
+                                <button type="submit" formaction="/vender_carro">Vender</button>
+                                <button type="submit" formaction="/atualizar_carro">Atualizar</button>
+                                <button type="submit" formaction="/remover_carro" class="remover">Remover</button>
+                            </form>
+                        </td>
+                    </tr>
+                <% } %>
+            </tbody>
+        </table>
+    </main>
+</body>
+
+</html>
