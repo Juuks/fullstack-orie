@@ -3,7 +3,8 @@ var express = require('express');
 var bodyParser = require('body-parser');
 
 var app = express();
-// a pasta estática é a de cima ("..") para usar as páginas dos outros LABs
+app.use(express.static(__dirname + '/public'));
+// pasta de cima ("..") para usar as páginas dos outros LABs sem copiar
 app.use(express.static(__dirname + '/..', { dotfiles: 'ignore' }));
 app.use(bodyParser.urlencoded({ extended: false }));
 app.use(bodyParser.json());
@@ -23,11 +24,11 @@ app.get('/', function (requisicao, resposta) {
 });
 
 app.get('/cadastra', function (requisicao, resposta) {
-    resposta.redirect('/lab8/Cadastro.html');
+    resposta.redirect('/Cadastro.html');
 });
 
 app.get('/login', function (requisicao, resposta) {
-    resposta.redirect('/lab8/Login.html');
+    resposta.redirect('/Login.html');
 });
 
 app.post('/cadastra', function (requisicao, resposta) {
