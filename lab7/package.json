@@ -1,0 +1,14 @@
+{
+  "name": "lab7-servidor",
+  "version": "1.0.0",
+  "description": "LAB 7 - Servidor estático com Node.js e Express",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "author": "Felipe Jun Sasahara",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
