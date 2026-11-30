@@ -1,6 +1,7 @@
 # Programação Full Stack
 
 Laboratórios da disciplina de Programação Full Stack - FEI.
+Com auxílio do Claude Opus 5.5 para estudar e realizar os laboratórios.
 
 O site principal fica no LAB 2 (`lab2/index.html` e `lab2/projects.html`). A tabela de projetos leva às páginas dos outros LABs.
 
